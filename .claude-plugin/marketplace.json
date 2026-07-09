@@ -1,0 +1,22 @@
+{
+  "name": "qa-agent-skill",
+  "description": "AI-powered end-to-end QA testing for any frontend app, driven by Chrome DevTools MCP.",
+  "owner": {
+    "name": "mexin"
+  },
+  "plugins": [
+    {
+      "name": "qa-agent",
+      "source": "./",
+      "description": "AI-driven browser QA testing — YAML specs from natural language, self-healing execution via Chrome DevTools MCP, terminal + HTML reports. No selectors, no test framework, no dependencies.",
+      "version": "0.1.0",
+      "author": {
+        "name": "mexin"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/mexin/qa-agent-skill",
+      "repository": "https://github.com/mexin/qa-agent-skill",
+      "keywords": ["qa", "testing", "e2e", "browser", "chrome-devtools", "self-healing", "skill"]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+name: Example — user login flow
+baseUrl: http://localhost:3000
+config:
+  healingEnabled: true
+  screenshotOnFailure: true
+  maxStepsPerAction: 15
+
+steps:
+  - id: open-login
+    action: Navigate to the login page
+    assert: Login form is visible with email and password fields
+
+  - id: enter-credentials
+    action: Fill in the login form
+    data:
+      email: test@example.com
+      password: password123
+
+  - id: submit-login
+    action: Click the login or sign in button
+    assert: User is redirected to the dashboard or home page
+    critical: true
+
+  - id: verify-logged-in
+    action: Check that the user's name or account menu is visible
+    assert: User appears to be authenticated

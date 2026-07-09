@@ -1,0 +1,18 @@
+{
+  "name": "qa-agent",
+  "version": "0.1.0",
+  "description": "AI-driven browser QA testing — YAML specs from natural language, self-healing execution via Chrome DevTools MCP, terminal + HTML reports.",
+  "author": {
+    "name": "mexin"
+  },
+  "homepage": "https://github.com/mexin/qa-agent-skill",
+  "repository": "https://github.com/mexin/qa-agent-skill",
+  "license": "MIT",
+  "keywords": ["qa", "testing", "e2e", "browser", "chrome-devtools", "self-healing"],
+  "mcpServers": {
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["chrome-devtools-mcp@latest"]
+    }
+  }
+}

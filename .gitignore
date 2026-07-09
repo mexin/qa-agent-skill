@@ -1,0 +1,4 @@
+.DS_Store
+.qa-session/
+results/
+node_modules/
